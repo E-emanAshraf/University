@@ -35,12 +35,12 @@ To test or demo the project:
    git clone https://github.com/E-emanAshraf/University.git
    cd University/First_Project
    ```
-2. Install dependencies (if any)
+2. Install dependencies 
 
    ```bash
    composer install
    ```
-3. Set up configuration (e.g. database, environment variables)
+3. Set up configuration
 
    ```bash
    .env.example to .env.
