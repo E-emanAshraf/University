@@ -43,7 +43,7 @@ To test or demo the project:
 3. Set up configuration (e.g. database, environment variables)
 
    ```bash
-   # Copy .env.example to .env.
+   .env.example to .env.
    ```
 4. Run database migrations or initial setup 
 
